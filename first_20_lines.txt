@@ -1,0 +1,20 @@
+<?xml version="1.1" encoding="UTF-8" ?>
+<data>
+    <row>
+        <freq>10000000</freq>
+        <lambda>29.9792458</lambda>
+        <rcs>1.56656770188279e-06</rcs>
+    </row>
+    <row>
+        <freq>13993993.993994</freq>
+        <lambda>21.4229374493562</lambda>
+        <rcs>6.00637273187789e-06</rcs>
+    </row>
+    <row>
+        <freq>17987987.987988</freq>
+        <lambda>16.6662585165275</lambda>
+        <rcs>1.63922220977949e-05</rcs>
+    </row>
+    <row>
+        <freq>21981981.981982</freq>
+        <lambda>13.6380995237705</lambda>
